@@ -100,5 +100,7 @@ Lange „Options“ galima nustatyti įvairias žaidimo parinktis. Lange „Char
 
 Žaidimo lygiuose naudotojas gali atidaryti pauzės meniu, kuriame yra galimybė: tęsti žaidimą, pradėti iš naujo arba išeiti iš žaidimo.
 
+Žaidimo lygyje gali judėti į visas puses naudojant W,A,S,D mygtukais, o taikytis į priešus su pelyte ir į juos šaudyti - su kairiuoju pelės mygtuku.
+
 
 
